@@ -4,6 +4,7 @@ import { ThemeProvider } from './contexts/ThemeContext';
 import ErrorBoundary from './components/ErrorBoundary';
 import { Toaster } from 'react-hot-toast';
 import MaintenanceGuard from './components/MaintenanceGuard';
+import { Analytics } from '@vercel/analytics/react';
 
 // Public Pages
 import Home from './pages/public/Home';
@@ -131,6 +132,7 @@ export default function App() {
             </Routes>
           </Router>
         </AuthProvider>
+        <Analytics />
       </ThemeProvider>
     </ErrorBoundary>
   );
